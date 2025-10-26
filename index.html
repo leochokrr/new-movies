@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>leo's Movie - for Cris</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🎬 <span class="mint-text">leo's</span> Movie</h1>
+            <p class="subtitle">for Cris</p>
+            <p class="subtitle blue-text">영화보러 가자!</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="movies-section">
+                <h2 class="section-title">현재 상영중</h2>
+                <div id="movies-container" class="movies-grid">
+                    <!-- 동적으로 추가될 영화 카드들 -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p>영화 정보를 불러오는 중...</p>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Vibe Movie. Made with ❤️ using The Movie Database API</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
